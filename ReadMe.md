@@ -1,5 +1,5 @@
 # 💫 About Me:
-## 👋 Hi, I'm Ghilman, an AI & Data Science enthusiast from Pakistan<br><br>🎓 BS Information Technology, University of Agriculture Faisalabad (UAF)<br>🤖 Building AI-powered apps with Gemini API, RAG, and Streamlit<br>🧠 Focused on Agentic AI systems and real-world LLM projects<br>🤝 Open to collaborating on open-source AI and data projects<br>📊 Working with Machine Learning, NumPy, pandas, and web scraping<br>🐍 Ask me about Python, Data Science, Scikit-learn, or building RAG chatbots<br>⚡ Completing the NexSkill Full-Stack AI Bootcamp
+## 👋 Hi, I'm Ghilman, an AI & LLM enthusiast from Pakistan<br><br>🎓 BS Information Technology, University of Agriculture Faisalabad (UAF)<br>🤖 Building AI-powered apps with Gemini API, RAG, and Streamlit<br>🧠 Focused on Agentic AI systems and real-world LLM projects<br>🤝 Open to collaborating on open-source AI and data projects<br>📊 Working with Machine Learning, NumPy, pandas, and web scraping<br>🐍 Ask me about Python, Data Science, Scikit-learn, or building RAG chatbots<br>⚡ Completing the NexSkill Full-Stack AI Bootcamp
 
 
 ## 🌐 Socials:
